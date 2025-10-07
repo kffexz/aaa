@@ -1,0 +1,44 @@
+.header {
+  background: var(--primary);
+  padding: 16px 20px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+}
+
+.logoArea {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 42px;
+  border-radius: 6px;
+}
+
+.header h1 {
+  font-size: 1.1rem;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+.navBtn {
+  background: #fff;
+  color: var(--primary);
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+.navBtn:hover {
+  background: var(--primary-light);
+  color: #fff;
+}
